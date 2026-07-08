@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Careers — Sameer Cattle Breeders</title>
+<meta name="description" content="Farm worker, trainee, and internship opportunities at Sameer Cattle Breeders, Kiambu County.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">Sameer Cattle Breeders <span>Thika &middot; Kiambu County</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-outline" style="color:var(--pasture-dark);border-color:var(--line);">Visit us</a>
+      <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero" style="position:relative;">
+  <div class="hero-media" style="position:absolute;inset:0;background-image:url('images/cow-holstein-side-01.jpeg');opacity:0.28;"></div>
+  <div class="wrap" style="position:relative;">
+    <span class="eyebrow" style="color:var(--dawn);">Careers</span>
+    <h1>Work on the farm</h1>
+    <p>We're usually looking for reliable hands and farmers who want to learn the trade properly.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Open roles</span>
+      <h2>Current opportunities</h2>
+    </div>
+    <div class="reveal">
+      <div class="job-card">
+        <div>
+          <span class="job-tag">Full-time</span>
+          <h3 style="margin:6px 0 4px;">Farm worker</h3>
+          <p style="margin:0;">Daily herd care — feeding, milking, cleaning, and general farm upkeep. No experience required, training provided.</p>
+        </div>
+      </div>
+      <div class="job-card">
+        <div>
+          <span class="job-tag">3-month program</span>
+          <h3 style="margin:6px 0 4px;">Trainee</h3>
+          <p style="margin:0;">Structured, paid trainee role covering breeding, AI, and herd management for farmers building their own dairy operation.</p>
+        </div>
+      </div>
+      <div class="job-card">
+        <div>
+          <span class="job-tag">Seasonal</span>
+          <h3 style="margin:6px 0 4px;">Intern</h3>
+          <p style="margin:0;">Short-term placements for agriculture students wanting hands-on experience with a working dairy herd.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="wrap" style="max-width:560px;">
+    <div class="section-head reveal">
+      <span class="eyebrow">Apply</span>
+      <h2>Send your application</h2>
+      <p>Tell us a bit about yourself and any experience you have — farm or otherwise.</p>
+    </div>
+    <form class="panel reveal" id="application-form">
+      <div class="field-row">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" placeholder="07XX XXX XXX" required>
+        </div>
+      </div>
+      <div class="field">
+        <label for="role">Role you're applying for</label>
+        <select id="role" name="role" required>
+          <option value="farm-worker">Farm worker</option>
+          <option value="trainee">Trainee</option>
+          <option value="intern">Intern</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="experience">Relevant experience</label>
+        <textarea id="experience" name="experience" rows="4" placeholder="Any farm work, training, or education relevant to this role"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Submit application</button>
+      <p class="form-msg" id="application-msg"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Sameer Cattle Breeders</h4>
+        <p style="max-width:340px;">Pedigree dairy cattle and hands-on farmer training in Kiambu County, Kenya.</p>
+        <a href="#" data-wa-link class="btn btn-whatsapp" style="margin-top:10px;">Chat on WhatsApp</a>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:" data-phone></a>
+        <a href="mailto:" data-email></a>
+        <span data-address style="display:block;padding:5px 0;font-size:0.9rem;"></span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Sameer Cattle Breeders</span>
+      <span>Thika, Kiambu County, Kenya</span>
+    </div>
+  </div>
+</footer>
+
+<a href="#" data-wa-link class="wa-float" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.92 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.24-.64.81-.78.97-.15.17-.29.19-.53.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.48-1.39-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.24-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43-.14-.01-.31-.01-.47-.01-.17 0-.44.06-.67.31s-.88.86-.88 2.1.9 2.43 1.03 2.6c.12.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/careers.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
